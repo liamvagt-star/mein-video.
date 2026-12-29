@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>Mein Video</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; background: #f4f4f4; color: #111;
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+    }
+    main {
+      width: min(100%, 760px); background: #fff; padding: 22px;
+      border: 1px solid #ddd; border-radius: 16px;
+    }
+    h1 { margin: 0 0 18px; font-size: 1.5rem; }
+    video { display: block; width: 100%; max-height: 72vh; background: #000; border-radius: 10px; }
+    .download {
+      display: inline-block; margin-top: 16px; padding: 12px 18px;
+      color: #fff; background: #111; border-radius: 8px;
+      text-decoration: none; font-weight: 600;
+    }
+    p { color: #555; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Mein Video</h1>
+    <video controls playsinline preload="metadata">
+      <source src="https://fqdgubdfeblcdsshthry.supabase.co/storage/v1/object/public/videos/lv_0_20261229205018.mp4" type="video/mp4">
+      Dein Browser kann dieses Video leider nicht abspielen.
+    </video>
+    <a class="download" href="https://fqdgubdfeblcdsshthry.supabase.co/storage/v1/object/public/videos/lv_0_20261229205018.mp4" download="video.mp4">Video herunterladen</a>
+    <p>Zum Abspielen auf Play tippen.</p>
+  </main>
+</body>
+</html>
